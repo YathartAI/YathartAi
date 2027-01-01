@@ -1,156 +1,126 @@
-<h1 align="center">Hi 👋, I'm Yatharth Singhal</h1>
 
-<h3 align="center">
-🚀B.Tech in  Computer Science and Engineering  (Artificial Intelligence) Student | Aspiring AI Engineer 
-</h3>
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;AI+%7C+Python+Developer;Learning+Every+Day;Building+Real-World+Projects" />
-</p>
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:172554,100:6D28D9&height=220&section=header&text=YATHARTH%20SINGHAL&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Software%20Development&descAlignY=58&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,50:172554,100:6D28D9\&height=220\&section=header\&text=YATHARTH%20SINGHAL\&fontSize=42\&fontColor=ffffff\&fontAlignY=38\&desc=AI%20%7C%20Machine%20Learning%20%7C%20Software%20Development\&descAlignY=58\&descSize=15\&animation=fadeIn)" width="100%"/>
+
+\<a href="[https://github.com/YathartAI](https://github.com/YathartAI)">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+AI%2FML+Developer;Learning+%E2%80%A2+Building+%E2%80%A2+Innovating;Turning+Ideas+Into+Intelligent+Solutions;Exploring+the+Future+of+Technology](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=21\&duration=3000\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Aspiring+AI%2FML+Developer;Learning+%E2%80%A2+Building+%E2%80%A2+Innovating;Turning+Ideas+Into+Intelligent+Solutions;Exploring+the+Future+of+Technology)" alt="Typing SVG"/>
+\</a>
+
+\<br/>
+
+
+\
+
+
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-🎓 **B.Tech in Computer Science and Engineering  (Artificial Intelligence)** at **Galgotias University**
+Hey there! I'm **Yatharth Singhal**, an undergraduate Computer Science student specializing in Artificial Intelligence.
 
-💡 Passionate about **Artificial Intelligence, Python, and Software Development**
+I'm passionate about exploring how technology and intelligent systems can solve real-world problems.
 
-🌱 Currently expanding my knowledge in programming, problem-solving, and AI technologies.  
+- 🎓 Pursuing B.Tech in Computer Science (AI).
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 💻 Learning programming, problem-solving and DSA.
+- 🚀 Building projects and experimenting with new technologies.
+- 🏆 Interested in hackathons, innovation and collaborative development.
+- 🌱 Always learning something new.
 
-----
-
- ##🎯 My Goals 
-
-• Build Strong Foundation in Programming and Computer Science 
-• Develop exciting Ai and machine Learning Projets
-• Improve my data Strutures & Algorithms Skills 
-• participate In Hackathons And Coding Competitions 
-• Become A Skilled AI ENGINEER 
+> *"Technology is not just about writing code — it's about turning ideas into solutions."*
 
 ---
 
-### 🛠️ Tools & Technologies                                                                               🛠️ Tech Stack
+## ⚡ Tech Stack & Tools
 
-<p align="center">
+\<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,git,github,vscode" />
+### Programming Languages
 
-</p>
+\<img src="[https://skillicons.dev/icons?i=c,python](https://skillicons.dev/icons?i=c,python)" />
 
+### Development Tools
 
-<p align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" />
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+### Currently Exploring
 
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+\<img src="[https://skillicons.dev/icons?i=python,tensorflow,sklearn](https://skillicons.dev/icons?i=python,tensorflow,sklearn)" />
 
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-
-</p>
+\</div>
 
 ---
 
-## 🚀 Currently Learning
+## 🚀 Featured Projects
 
-- 🐍 Python
-- 💻 C & C++ Programming
-- 🌿 Git & GitHub
-- 🧠 Artificial Intelligence
-- 📚 Data Structures & Algorithms
+\<div align="center">
 
----
+\<a href="[https://github.com/YathartAI/CODSOFT_TASKNO](https://github.com/YathartAI/CODSOFT_TASKNO)">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=YathartAI&repo=CODSOFT_TASKNO&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=YathartAI\&repo=CODSOFT_TASKNO\&theme=tokyonight\&hide_border=true)" />
+\</a>
 
+\</div>
 
-## 🚀 Current Focus
-
-- 🤖 Building AI & Python Projects
-- 🌱 Learning Data Structures & Algorithms
-- 💻 Exploring Open Source
-- 📚 Improving Problem-Solving Skills
+More projects coming soon! Stay tuned. ✨
 
 ---
 
-## 🏅 Certifications & Learning
+## 📊 GitHub Analytics
 
-- **Google** — Introduction to Generative AI
-- **AWS** — Prompt Engineering
-- **IBM** — Fundamentals of Artificial Intelligence
-- **TCS iON** — Communication Skills
-- **AI Readiness / AI Foundation** — Foundation in Artificial Intelligence
-- **Coursera** — AI & Generative AI Learning
+\<div align="center">
 
----
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=YathartAI&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YathartAI\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" />
 
-## 📊 GitHub Stats
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YathartAI&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YathartAI\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YathartAI&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YathartAI&layout=compact&theme=tokyonight&hide_border=true" width="41%" />
-</p> 
+\<br/>
 
----
-   
-## 🔥 GitHub Streak
+\<img src="[https://streak-stats.demolab.com?user=YathartAI&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YathartAI\&theme=tokyonight\&hide_border=true)" />
 
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=YathartAI&theme=tokyonight&hide_border=true"/>
-
-</p>
+\</div>
 
 ---
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/YathartAI/YathartAI/output/github-contribution-grid-snake-dark.svg" />
-</p>
+## 🐍 Contribution Journey
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/YathartAI/YathartAI/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/YathartAI/YathartAI/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" width="100%"/>
+
+\</div>
 
 ---
 
+## 🎯 2027 Goals
 
-## 🤝 Connect With Me
-
-<p align="left">
-
-<a href="https://github.com/YathartAI">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/yatharth-singhal-504580409">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:singhalyatharth0@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
+- [ ] Strengthen C and Python fundamentals.
+- [ ] Master Data Structures and Algorithms.
+- [ ] Build practical AI/ML projects.
+- [ ] Participate in hackathons.
+- [ ] Contribute to open-source projects.
+- [ ] Prepare for Apple Swift Student Challenge.
+- [ ] Build a strong developer portfolio.
 
 ---
 
-## 👀 Profile Views
+## 🤝 Let's Connect
 
-<p align="center">
+\<div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YathartAI&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+\<a href="[https://github.com/YathartAI](https://github.com/YathartAI)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-</p>
+\<a href="[https://www.linkedin.com/in/yatharth-singhal-504580409/](https://www.linkedin.com/in/yatharth-singhal-504580409/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
 
+\<br/>\<br/>
 
----
+**💬 Open to learning, collaborating and building something meaningful!**
 
-## 💬 Quote
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:172554,100:050816&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6D28D9,50:172554,100:050816\&height=120\&section=footer)" width="100%"/>
 
-> **"Great software isn't built in a day—it's built one commit at a time."** 🚀
-
----
-
-<p align="center">
-
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-
-</p>
+\</div>
